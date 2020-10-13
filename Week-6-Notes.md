@@ -1,1 +1,1 @@
-* Lab 6.1 - Case: color.sh
+* Lab 6.1 - Case: [color.sh](https://github.com/wkloppenberg/CSI230-git/blob/main/color.sh)
