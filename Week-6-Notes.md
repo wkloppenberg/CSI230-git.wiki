@@ -1,1 +1,2 @@
 * Lab 6.1 - Case: [color.sh](https://github.com/wkloppenberg/CSI230-git/blob/main/color.sh)
+* Lab 6.2 - Iteration: [hostlookup.sh](https://github.com/wkloppenberg/CSI230-git/blob/main/hostlookup.sh), [converter.sh](https://github.com/wkloppenberg/CSI230-git/blob/main/converter.sh), [hostnames.txt](https://github.com/wkloppenberg/CSI230-git/blob/main/hostnames.txt)
